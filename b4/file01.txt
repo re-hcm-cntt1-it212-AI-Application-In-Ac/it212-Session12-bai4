@@ -1,0 +1,184 @@
+Prompt 1 - Sinh Test Case
+Đóng vai Senior QA Engineer có hơn 10 năm kinh nghiệm kiểm thử hệ thống ngân hàng số.
+
+Bối cảnh:
+
+Dự án ABC Bank đã hoàn thành chức năng Đăng ký mở tài khoản trực tuyến.
+
+API gồm các trường:
+
+- fullName
+- phone
+- email
+- citizenId
+
+Yêu cầu:
+
+Phân tích chức năng và sinh danh sách Test Case.
+
+Bao gồm đầy đủ:
+
+1. Positive Test Cases
+- Dữ liệu hợp lệ.
+- Đăng ký thành công.
+
+2. Negative Test Cases
+- Để trống từng trường.
+- Sai định dạng email.
+- Sai định dạng số điện thoại.
+- CCCD không đủ 12 số.
+- CCCD chứa ký tự.
+- Email đã tồn tại.
+- CCCD đã tồn tại.
+
+3. Boundary Test Cases
+- fullName ngắn nhất.
+- fullName dài nhất.
+- citizenId 11 số.
+- citizenId 12 số.
+- citizenId 13 số.
+- email dài tối đa.
+- phone tối thiểu.
+- phone tối đa.
+
+Mỗi Test Case gồm:
+
+- Test Case ID
+- Test Scenario
+- Input
+- Expected Result
+- Priority
+- Test Type
+
+Xuất thành bảng Markdown.
+Prompt 2 - Sinh Mock Data
+Đóng vai Senior QA Engineer.
+
+Sinh dữ liệu kiểm thử cho API Đăng ký mở tài khoản.
+
+Yêu cầu:
+
+Sinh đúng 50 khách hàng.
+
+Xuất theo định dạng CSV.
+
+Các cột gồm:
+
+fullName
+
+phone
+
+email
+
+citizenId
+
+Yêu cầu dữ liệu:
+
+- Họ tên hoàn toàn theo người Việt Nam.
+- Email hợp lệ.
+- Đầu số điện thoại Việt Nam.
+- CCCD đúng 12 số.
+- Không trùng dữ liệu.
+- Dữ liệu đủ đa dạng.
+
+Không sinh dữ liệu giả kiểu John Smith.
+
+Chỉ xuất nội dung CSV.
+
+Không giải thích.
+Prompt 3 - Sinh Unit Test
+Đóng vai Senior Java QA Engineer.
+
+Dựa trên project Spring Boot đã sinh ở Bài 03.
+
+Hãy viết toàn bộ Unit Test.
+
+Yêu cầu:
+
+Sử dụng
+
+- JUnit 5
+
+- Mockito
+
+Viết đầy đủ các class test cho
+
+- Controller
+
+- Service
+
+Mock Repository.
+
+Bao phủ các trường hợp:
+
+Đăng ký thành công.
+
+Email đã tồn tại.
+
+CCCD đã tồn tại.
+
+Email sai định dạng.
+
+CCCD sai định dạng.
+
+Tên rỗng.
+
+Số điện thoại sai.
+
+Repository phát sinh Exception.
+
+Kiểm tra Response.
+
+Kiểm tra HTTP Status.
+
+Kiểm tra verify() của Mockito.
+
+Đặt tên test theo chuẩn:
+
+shouldRegisterSuccessfully()
+
+shouldThrowExceptionWhenEmailExists()
+
+...
+
+Toàn bộ code phải có JavaDoc.
+
+Comment tiếng Việt ở các đoạn xử lý.
+
+Không bỏ sót class.
+Prompt 4 - Review Unit Test
+Đóng vai Senior Test Architect.
+
+Review toàn bộ Unit Test vừa sinh.
+
+Kiểm tra:
+
+- Code Coverage
+
+- Clean Code
+
+- Mockito Best Practice
+
+- Assert
+
+- Verify
+
+- Naming Convention
+
+Nếu phát hiện thiếu trường hợp kiểm thử.
+
+Hãy bổ sung.
+
+Sau đó xuất phiên bản hoàn chỉnh.
+Prompt 5 - Xuất file CSV
+Xuất lại toàn bộ Mock Data thành file CSV hoàn chỉnh.
+
+Tên file:
+
+mock_customers.csv
+
+Không giải thích.
+
+Không Markdown.
+
+Chỉ xuất dữ liệu CSV.
